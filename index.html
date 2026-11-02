@@ -3,334 +3,299 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Watches website</title>
+    <title>Entus — Luxury Watches, Timeless Precision</title>
+    <meta name="description" content="Entus curates exceptional timepieces from the world's most respected houses. Precision engineering, enduring materials, timeless design.">
+    <meta name="theme-color" content="#14110c">
 
-    <!--link to css-->
+    <!-- Site styles -->
     <link rel="stylesheet" href="style.css">
 
-    <!--remix Icons-->
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
 
-    <!-- Boxicons required -->
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
-
-    <!-- Swiper CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-
+    <!-- Perf: warm up icon font + hero before render -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preload" as="image" href="images/home.jpg">
 </head>
 <body>
 
-    <!--header-->
+    <!-- ================= Header ================= -->
     <header>
-        <!--nav-->
         <div class="nav container">
-
-            <!--menu icon-->
-            <!-- Added aria-controls & aria-expanded for accessibility -->
-            <button id="menu-icon"
-              aria-controls="navlinks"
-              aria-expanded="false"
-              aria-label="Toggle navigation">
+            <button id="menu-icon" aria-controls="navlinks" aria-expanded="false" aria-label="Toggle navigation">
                 <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
 
-            <!--logo-->
-            <a href="#" class="logo" aria-label="Go to homepage"><img src="images/logo.png" alt="Entus logo"></a>
+            <a href="#home" class="logo" aria-label="Entus — back to top">
+                <img src="images/logo.svg" alt="Entus logo" width="150" height="40">
+            </a>
 
-            <!--Navbar Links-->
-            <nav class="nav-links" id="navlinks" role="navigation" aria-hidden="true">
+            <nav class="nav-links" id="navlinks" aria-label="Main navigation">
                 <a href="#features" class="nav-link">Features</a>
-                <a href="#pricing" class="nav-link">Pricing</a>
                 <a href="#collection" class="nav-link">Collection</a>
+                <a href="#offers" class="nav-link">Offers</a>
                 <a href="#about" class="nav-link">About</a>
             </nav>
 
-            <!--Profile image-->
-            <a href="/" class="profile-img" aria-label="Profile">
-                <img src="images/profile.png" alt="Profile image"/>
+            <a href="#about" class="profile-img" aria-label="Account">
+                <img src="images/profile.svg" alt="" width="40" height="40">
             </a>
         </div>
     </header>
 
-    <!-- full-screen overlay used for mobile menu and to catch outside clicks -->
+    <!-- full-screen overlay for the mobile menu / outside clicks -->
     <div id="menu-overlay" class="menu-overlay" hidden aria-hidden="true"></div>
 
-    <!--Main content -->
     <main id="main">
 
-        <!--Home-->
+        <!-- ================= Home ================= -->
         <section class="home" id="home">
             <div class="home-data container">
-
                 <div class="home-text">
-                    <h3>Welcome To Entus</h3>
-                    <h2><span>The perfect moment</span><br> between past and <br>Future</h2>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nihil, eaque? Similique doloribus facilis eum. Impedit delectus cum officia dolor officiis earum id commodi, laborum magni quibusdam dignissimos obcaecati, aliquam quas.</p>
+                    <p class="eyebrow">Welcome to Entus</p>
+                    <h1 class="home-title"><span>The perfect moment</span> between past and future.</h1>
+                    <p class="home-lead">
+                        Entus curates exceptional timepieces from the world's most respected houses —
+                        precision engineering, enduring materials, and design that outlives every trend.
+                    </p>
 
                     <div class="home-btns">
-                        <a href="#" class="btn order-btn">Order Now</a>
-                        <a href="#" class="btn expolore-btn">Explore More</a>
+                        <a href="#collection" class="btn btn-primary">Order Now</a>
+                        <a href="#collection" class="btn btn-ghost">Explore More</a>
                     </div>
 
-                    <h4>Already a member of our company <a href="#">Sign In</a></h4>
+                    <p class="home-note">Already a member of our company? <a href="#about">Sign in</a></p>
                 </div>
 
-                <!--Home Image-->
-                <div class="home-img" aria-hidden="true">
-                    <img src="images/home.png" alt="Featured watch on a table">
+                <div class="home-media scroll-reveal">
+                    <img src="images/home.jpg" alt="Close-up of a luxury steel chronograph on a dark background"
+                         width="1200" height="1350">
                 </div>
-
             </div>
         </section>
 
-        <!--Feature-->
+        <!-- ================= Features ================= -->
         <section class="features" id="features">
             <div class="feature-content container">
-
-                <div class="feature">
-                    <div class="icon blue" aria-hidden="true">
-                        <i class="ri-award-line"></i>
-                    </div>
+                <div class="feature scroll-reveal">
+                    <div class="icon" aria-hidden="true"><i class="ri-award-line"></i></div>
                     <div class="content">
                         <h2>34k+ <span>Original Products</span></h2>
-                        <p>Lorem illum facere commodi reiciendis quaerat adipisci eos vero! Totam iste vel tempore neque accusamus aliquid?</p>
+                        <p>Every piece is sourced directly from authorised makers and verified before it ships.</p>
                     </div>
                 </div>
-
-                <div class="feature">
-                    <div class="icon pink" aria-hidden="true">
-                        <i class="ri-box-3-line"></i>
-                    </div>
+                <div class="feature scroll-reveal" style="--d:.1s">
+                    <div class="icon" aria-hidden="true"><i class="ri-box-3-line"></i></div>
                     <div class="content">
                         <h2>220+ <span>Luxury Brands</span></h2>
-                        <p>Lorem Officia autem nobis tenetur deleniti voluptatibus ipsum saepe molestias nesciunt dolores. Hic, illum!</p>
+                        <p>From independent ateliers to historic Swiss manufactures, all in one collection.</p>
                     </div>
                 </div>
-
-                <div class="feature">
-                    <div class="icon orange" aria-hidden="true">
-                        <i class="ri-arrow-go-back-line"></i>
-                    </div>
+                <div class="feature scroll-reveal" style="--d:.2s">
+                    <div class="icon" aria-hidden="true"><i class="ri-arrow-go-back-line"></i></div>
                     <div class="content">
                         <h2>64k+ <span>Free Returns</span></h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium atque optio minus ducimus nisi placeat.</p>
+                        <p>Changed your mind? Return any watch within 30 days, free, no questions asked.</p>
                     </div>
                 </div>
-
             </div>
         </section>
 
-        <!-- Products Section -->
+        <!-- ================= Collection ================= -->
         <section class="collection" id="collection">
-
-            <div class="heading container">
-                <h1>Best <span>Collection</span></h1>
+            <div class="section-head container scroll-reveal">
+                <p class="eyebrow">Curated for you</p>
+                <h2>Best <em>Collection</em></h2>
+                <p>Six houses, one standard — watches chosen for movement, material and story.</p>
             </div>
 
             <div class="collection-container container">
 
-                <!-- Product Box -->
-                <div class="box">
-                    <img src="images/collection-1.png" alt="Apple Watch Series 6">
+                <article class="box scroll-reveal">
+                    <img src="images/collection-1.jpg" alt="Aurum Chrono — dress chronograph with brown leather strap" width="900" height="1125" loading="lazy">
                     <div class="content">
-                        <h2>Apple Watch Series 6</h2>
-
-                        <div class="stars" aria-hidden="true">
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star-half'></i>
+                        <h3>Aurum Chrono</h3>
+                        <p class="box-sub">Skeleton dial · Sapphire crystal</p>
+                        <div class="stars" aria-label="Rated 4.5 out of 5">
+                            <i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-half-fill" aria-hidden="true"></i>
                         </div>
-
-                        <span class="price">$50.05</span>
-
-                        <a href="#" class="cart-btn" aria-label="Add Apple Watch Series 6 to cart">
-                          <i class='bx bx-cart-alt' aria-hidden="true"></i>
-                        </a>
+                        <span class="price">$289.00</span>
+                        <a href="#offers" class="cart-btn" aria-label="Add Aurum Chrono to cart"><i class="ri-shopping-bag-2-line" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <div class="box">
-                    <img src="images/collection-2.png" alt="Apple Watch Series 6">
+                <article class="box scroll-reveal" style="--d:.08s">
+                    <img src="images/collection-2.jpg" alt="Heritage Explorer — steel sports watch, dark dial" width="900" height="1125" loading="lazy">
                     <div class="content">
-                        <h2>Apple Watch Series 6</h2>
-
-                        <div class="stars" aria-hidden="true">
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star-half'></i>
+                        <h3>Heritage Explorer</h3>
+                        <p class="box-sub">Automatic · 100 m water resistance</p>
+                        <div class="stars" aria-label="Rated 4.5 out of 5">
+                            <i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-half-fill" aria-hidden="true"></i>
                         </div>
-
-                        <span class="price">$50.05</span>
-
-                        <a href="#" class="cart-btn" aria-label="Add Apple Watch Series 6 to cart">
-                          <i class='bx bx-cart-alt' aria-hidden="true"></i>
-                        </a>
-
+                        <span class="price">$215.00</span>
+                        <a href="#offers" class="cart-btn" aria-label="Add Heritage Explorer to cart"><i class="ri-shopping-bag-2-line" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <div class="box">
-                    <img src="images/collection-3.png" alt="Apple Watch Series 6">
+                <article class="box scroll-reveal" style="--d:.16s">
+                    <img src="images/collection-3.jpg" alt="Regatta GMT — diver chronograph with orange accents" width="900" height="1125" loading="lazy">
                     <div class="content">
-                        <h2>Apple Watch Series 6</h2>
-
-                        <div class="stars" aria-hidden="true">
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star-half'></i>
+                        <h3>Regatta GMT</h3>
+                        <p class="box-sub">Diver bezel · Ceramic insert</p>
+                        <div class="stars" aria-label="Rated 4.5 out of 5">
+                            <i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-half-fill" aria-hidden="true"></i>
                         </div>
-
-                        <span class="price">$50.05</span>
-
-                        <a href="#" class="cart-btn" aria-label="Add Apple Watch Series 6 to cart">
-                          <i class='bx bx-cart-alt' aria-hidden="true"></i>
-                        </a>
+                        <span class="price">$349.00</span>
+                        <a href="#offers" class="cart-btn" aria-label="Add Regatta GMT to cart"><i class="ri-shopping-bag-2-line" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <div class="box">
-                    <img src="images/collection-4.png" alt="Apple Watch Series 6">
+                <article class="box scroll-reveal">
+                    <img src="images/collection-4.jpg" alt="Classique Or — gold dress watch with mesh bracelet" width="900" height="1125" loading="lazy">
                     <div class="content">
-                        <h2>Apple Watch Series 6</h2>
-
-                        <div class="stars" aria-hidden="true">
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star-half'></i>
+                        <h3>Classique Or</h3>
+                        <p class="box-sub">Gold case · Diamond indices</p>
+                        <div class="stars" aria-label="Rated 4.5 out of 5">
+                            <i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-half-fill" aria-hidden="true"></i>
                         </div>
-
-                        <span class="price">$50.05</span>
-
-                        <a href="#" class="cart-btn" aria-label="Add Apple Watch Series 6 to cart">
-                          <i class='bx bx-cart-alt' aria-hidden="true"></i>
-                        </a>
+                        <span class="price">$275.00</span>
+                        <a href="#offers" class="cart-btn" aria-label="Add Classique Or to cart"><i class="ri-shopping-bag-2-line" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <!--extra file img -->
-                <div class="box">
-                    <img src="images/collection-1.png" alt="Apple Watch Series 6">
+                <article class="box scroll-reveal" style="--d:.08s">
+                    <img src="images/collection-5.jpg" alt="Minimal Noir — matte black minimal watch" width="900" height="1125" loading="lazy">
                     <div class="content">
-                        <h2>Apple Watch Series 6</h2>
-
-                        <div class="stars" aria-hidden="true">
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star'></i>
-                            <i class='bx bxs-star-half'></i>
+                        <h3>Minimal Noir</h3>
+                        <p class="box-sub">Ultra-thin · Mesh strap</p>
+                        <div class="stars" aria-label="Rated 4.5 out of 5">
+                            <i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-half-fill" aria-hidden="true"></i>
                         </div>
-
-                        <span class="price">$50.05</span>
-
-                        <a href="https://stopgrab.com/product/apple-watch-series-7-41mm-1-466-1680783529-3763" class="cart-btn" aria-label="View product">
-                            <i class='bx bx-cart-alt' aria-hidden="true"></i>
-                        </a>
+                        <span class="price">$129.00</span>
+                        <a href="#offers" class="cart-btn" aria-label="Add Minimal Noir to cart"><i class="ri-shopping-bag-2-line" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
+
+                <article class="box scroll-reveal" style="--d:.16s">
+                    <img src="images/promotion.jpg" alt="Field watch resting on coastal rocks at sunset" width="1400" height="900" loading="lazy">
+                    <div class="content">
+                        <h3>Horizon Field</h3>
+                        <p class="box-sub">Sunburst dial · Canvas strap</p>
+                        <div class="stars" aria-label="Rated 4.5 out of 5">
+                            <i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-fill" aria-hidden="true"></i><i class="ri-star-half-fill" aria-hidden="true"></i>
+                        </div>
+                        <span class="price">$159.00</span>
+                        <a href="#offers" class="cart-btn" aria-label="Add Horizon Field to cart"><i class="ri-shopping-bag-2-line" aria-hidden="true"></i></a>
+                    </div>
+                </article>
 
             </div>
         </section>
 
-        <!-- Highlight 1 -->
+        <!-- ================= Highlight 1 ================= -->
         <section class="highlight-1">
-            <img src="images/highlight-1.png" alt="Quality watches" class="highlight-img">
-            <div class="highlight-text">
-                <h2 class="heading-title">Committed to the best Quality and Results</h2>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                    Hic impedit dolorum voluptatibus sint dolore ea quo omnis voluptate
-                </p>
-                <a href="#" class="highlight-btn btn">Buy Now</a>
+            <div class="highlight-inner container">
+                <div class="highlight-text scroll-reveal">
+                    <p class="eyebrow">Our promise</p>
+                    <h2>Committed to the best quality and results</h2>
+                    <p>Each watch is inspected by hand, timed on a timegrapher, and backed by a two-year
+                       international warranty — so it keeps the exact second, not just the look.</p>
+                    <a href="#offers" class="btn btn-primary">Buy Now</a>
+                </div>
+                <div class="highlight-media scroll-reveal" style="--d:.1s">
+                    <img src="images/highlight-1.jpg" alt="Macro detail of a blue chronograph dial and steel bracelet" width="1400" height="1000" loading="lazy">
+                </div>
             </div>
         </section>
 
-        <!-- Highlight 2 -->
+        <!-- ================= Highlight 2 (dark) ================= -->
         <section class="highlight-2">
-            <div class="highlight-content container">
-                <div class="highlight-text">
-                    <h2 class="heading-title">The best product for your best time</h2>
-                    <p>
-                        Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                        Hic impedit dolorum voluptatibus sint dolore ea quo omnis voluptate
-                    </p>
-                    <a href="#" class="highlight-btn btn">Buy Now</a>
+            <div class="highlight-inner container">
+                <div class="highlight-text scroll-reveal">
+                    <p class="eyebrow">Signature series</p>
+                    <h2>The best product for your best time</h2>
+                    <p>From boardroom to black-tie, the Signature series pairs restrained design with
+                       haute horology finishing you can feel under the cuff.</p>
+                    <a href="#offers" class="btn btn-gold">Buy Now</a>
                 </div>
-                <img src="images/highlight-2.png" alt="Featured product" class="highlight-img">
+                <div class="highlight-media scroll-reveal" style="--d:.1s">
+                    <img src="images/highlight-2.jpg" alt="Chronograph with brown leather strap reflecting red light" width="1400" height="1000" loading="lazy">
+                </div>
             </div>
         </section>
 
-        <!-- Highlight 3 -->
+        <!-- ================= Highlight 3 ================= -->
         <section class="highlight-3">
-            <img src="images/highlight-3.png" alt="Watches around the world" class="highlight-img">
-            <div class="highlight-text">
-                <h2 class="heading-title">Universal timekeepers of the world</h2>
-                <p>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                    Hic impedit dolorum voluptatibus sint dolore ea quo omnis voluptate
-                </p>
-                <a href="#" class="highlight-btn btn">Buy Now</a>
-            </div>
-        </section>
-
-        <!-- Promotion section-->
-        <section class="promotion">
-            <div class="promotion-container container">
-                <div class="promotion-text">
-                    <h2 class="heading-title">Sale up to 50% Offer</h2>
-                    <p>Apple watch series 4</p>
-                    <a href="#" class="highlight-btn btn">Buy Now</a>
+            <div class="highlight-inner container">
+                <div class="highlight-text scroll-reveal">
+                    <p class="eyebrow">Around the world</p>
+                    <h2>Universal timekeepers of the world</h2>
+                    <p>Worn on summits, regattas and midnight flights — the same precision, wherever
+                       the day takes you.</p>
+                    <a href="#offers" class="btn btn-primary">Buy Now</a>
                 </div>
-                <img src="images/promotion.png" alt="Promotion" class="promotion-img">
+                <div class="highlight-media scroll-reveal" style="--d:.1s">
+                    <img src="images/highlight-3.jpg" alt="Minimal wristwatch held against a soft grey sky" width="1400" height="1000" loading="lazy">
+                </div>
             </div>
         </section>
 
-        <!--footer-->
-        <footer class="footer container" id="about" aria-label="Footer">
-            <div class="footer-box">
-                <h3>Our Services</h3>
-                <a href="#">Luxury Brand</a>
-                <a href="#">Original Products</a>
-                <a href="#">Free Returns</a>
+        <!-- ================= Promotion ================= -->
+        <section class="promotion" id="offers">
+            <div class="promotion-container container">
+                <div class="promotion-text scroll-reveal">
+                    <p class="eyebrow">Limited time</p>
+                    <h2>Sale up to 50% off</h2>
+                    <p class="promotion-sub">Heritage Explorer automatic — this week only.</p>
+                    <a href="#collection" class="btn btn-ink">Buy Now</a>
+                </div>
+                <div class="highlight-media promotion-media scroll-reveal" style="--d:.1s">
+                    <img src="images/promotion.jpg" alt="Field watch resting on coastal rocks at sunset" width="1400" height="900" loading="lazy">
+                </div>
             </div>
-            <div class="footer-box">
-                <h3>Our Products</h3>
-                <a href="#">Apple Watch</a>
-                <a href="#">Rolex Watch</a>
-                <a href="#">Types Luxury Watch</a>
+        </section>
+
+        <!-- ================= Footer ================= -->
+        <footer class="site-footer" id="about">
+            <div class="footer container">
+                <div class="footer-box footer-brand">
+                    <a href="#home" class="logo footer-logo" aria-label="Entus — back to top">
+                        <img src="images/logo.svg" alt="Entus logo" width="150" height="40">
+                    </a>
+                    <p class="footer-tag">Timepieces worth passing on. Verified quality, free returns, worldwide delivery.</p>
+                    <div class="social">
+                        <a href="#" aria-label="Entus on Facebook"><i class="ri-facebook-line" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Entus on Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Entus on X"><i class="ri-twitter-x-line" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <nav class="footer-box" aria-label="Services">
+                    <h3>Our Services</h3>
+                    <a href="#features">Luxury Brands</a>
+                    <a href="#features">Original Products</a>
+                    <a href="#features">Free Returns</a>
+                </nav>
+                <nav class="footer-box" aria-label="Products">
+                    <h3>Our Products</h3>
+                    <a href="#collection">Dress Watches</a>
+                    <a href="#collection">Dive Watches</a>
+                    <a href="#collection">Minimal Collection</a>
+                </nav>
+                <div class="footer-box">
+                    <h3>Contact</h3>
+                    <a href="#" rel="noopener">Pathari 1221/21</a>
+                    <a href="tel:+977980000000">+977 980 000 000</a>
+                    <a href="mailto:nabinexample@gmail.com">nabinexample@gmail.com</a>
+                </div>
             </div>
-            <div class="footer-box">
-                <h3>Contact</h3>
-                <a href="#">Pathari 1221/21</a>
-                <a href="tel:+977980000000">+977980000000</a>
-                <a href="mailto:nabinexample@gmail.com">nabinexample@gmail.com</a>
+
+            <div class="copyright container">
+                <p>© <span id="year">2026</span> Nabin Khadka | All Rights Reserved</p>
             </div>
         </footer>
 
-        <div class="copyright container">
-            <p>© 2025 Nabin Khadka | All Rights Reserved</p>
-            <div class="social" aria-hidden="true">
-                <a href="#"><i class="ri-facebook-line"></i></a>
-                <a href="#"><i class="ri-instagram-line"></i></a>
-                <a href="#"><i class="ri-twitter-x-line"></i></a>
-            </div>
-        </div>
-
     </main>
 
-    <!-- Swiper JS -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
-    <!--Link To JS-->
-    <script src="js/main.js"></script>
-
+    <script src="main.js" defer></script>
 </body>
 </html>
