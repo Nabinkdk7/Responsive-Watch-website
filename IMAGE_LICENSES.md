@@ -19,4 +19,4 @@ export time (products 900×1125, editorial 1400×1000/900, hero 1200×1350, q=80
 | images/highlight-2.jpg | photo-1539874754764-5a96559165b0 | https://images.unsplash.com/photo-1539874754764-5a96559165b0 |
 | images/highlight-3.jpg | photo-1542496658-e33a6d0d50f6 | https://images.unsplash.com/photo-1542496658-e33a6d0d50f6 |
 | images/promotion.jpg | photo-1533139502658-0198f920d8e8 | https://images.unsplash.com/photo-1533139502658-0198f920d8e8 |
-| images/logo.svg / profile.svg | original vector art created for this project | — |
+| images/favicon.svg, favicon.ico, images/apple-touch-icon.png, images/icon-512.png | original vector art created for this project | — |

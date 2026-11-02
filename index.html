@@ -13,8 +13,16 @@
     <!-- Remix Icons -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
 
-    <!-- Perf: warm up icon font + hero before render -->
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <!-- Fonts: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Favicons -->
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <!-- Perf: warm up hero before render -->
     <link rel="preload" as="image" href="images/home.jpg">
 </head>
 <body>
@@ -27,7 +35,10 @@
             </button>
 
             <a href="#home" class="logo" aria-label="Entus — back to top">
-                <img src="images/logo.svg" alt="Entus logo" width="150" height="40">
+                <svg width="150" height="40" viewBox="0 0 150 40" aria-hidden="true">
+                    <text x="0" y="29" font-family="Roboto, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="7" fill="currentColor">ENTUS</text>
+                    <circle cx="141" cy="25" r="3.5" fill="#c9a227"/>
+                </svg>
             </a>
 
             <nav class="nav-links" id="navlinks" aria-label="Main navigation">
@@ -38,7 +49,10 @@
             </nav>
 
             <a href="#about" class="profile-img" aria-label="Account">
-                <img src="images/profile.svg" alt="" width="40" height="40">
+                <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+                    <rect width="40" height="40" rx="9" fill="#14110c"/>
+                    <text x="20" y="26.5" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="500" fill="#c9a227">N</text>
+                </svg>
             </a>
         </div>
     </header>
@@ -260,7 +274,10 @@
             <div class="footer container">
                 <div class="footer-box footer-brand">
                     <a href="#home" class="logo footer-logo" aria-label="Entus — back to top">
-                        <img src="images/logo.svg" alt="Entus logo" width="150" height="40">
+                        <svg width="150" height="40" viewBox="0 0 150 40" aria-hidden="true">
+                    <text x="0" y="29" font-family="Roboto, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="7" fill="currentColor">ENTUS</text>
+                    <circle cx="141" cy="25" r="3.5" fill="#c9a227"/>
+                </svg>
                     </a>
                     <p class="footer-tag">Timepieces worth passing on. Verified quality, free returns, worldwide delivery.</p>
                     <div class="social">

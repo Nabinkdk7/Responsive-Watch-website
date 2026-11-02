@@ -3,7 +3,7 @@
    Mobile-first · custom properties · fluid clamp() type · no frameworks
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
 
 :root {
     /* palette */
@@ -25,8 +25,8 @@
     --header-h:      72px;
     --radius:        18px;
     --radius-sm:     12px;
-    --font-display:  "Playfair Display", Georgia, "Times New Roman", serif;
-    --font-body:     "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-display:  "Roboto", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-body:     "Roboto", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
 
     /* motion + depth */
     --ease:          cubic-bezier(0.4, 0, 0.2, 1);
@@ -65,14 +65,14 @@ section {
 }
 
 /* ---------- typography ---------- */
-h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.15; }
 
 .eyebrow {
     display: inline-flex;
     align-items: center;
     gap: 0.65rem;
     font-size: 0.75rem;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: 0.22em;
     text-transform: uppercase;
     color: var(--gold-deep);
@@ -91,7 +91,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.
     justify-content: center;
     padding: 0.85rem 1.9rem;
     border-radius: 999px;
-    font-weight: 600;
+    font-weight: 500;
     font-size: 0.95rem;
     letter-spacing: 0.02em;
     transition: background-color 0.3s var(--ease), color 0.3s var(--ease),
@@ -143,7 +143,7 @@ header.shadow { box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(23, 19, 14, 0.0
     border-radius: 10px;
 }
 
-.logo img { width: 128px; height: auto; }
+.logo svg { width: 128px; height: auto; display: block; }
 
 .nav-links {
     position: absolute;
@@ -173,7 +173,7 @@ header.shadow { box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(23, 19, 14, 0.0
 }
 .nav-link:hover { color: var(--gold-deep); }
 
-.profile-img img { width: 40px; height: 40px; border-radius: 10px; box-shadow: var(--shadow-sm); }
+.profile-img svg { width: 40px; height: 40px; border-radius: 10px; box-shadow: var(--shadow-sm); display: block; }
 
 .menu-overlay {
     position: fixed;
@@ -219,7 +219,7 @@ header.shadow { box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(23, 19, 14, 0.0
 }
 
 .home-note { margin-top: 1.6rem; font-size: 0.92rem; color: var(--ink-soft); }
-.home-note a { color: var(--gold-deep); font-weight: 600; border-bottom: 1px solid var(--gold); }
+.home-note a { color: var(--gold-deep); font-weight: 500; border-bottom: 1px solid var(--gold); }
 
 .home-media {
     position: relative;
@@ -280,7 +280,7 @@ header.shadow { box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(23, 19, 14, 0.0
 .feature:hover .icon { background: var(--gold); color: var(--dark); transform: translateY(-3px); }
 
 .content h2 { font-size: 1.45rem; }
-.content h2 span { display: block; font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; color: var(--gold-deep); margin-top: 2px; }
+.content h2 span { display: block; font-family: var(--font-body); font-size: 0.95rem; font-weight: 700; color: var(--gold-deep); margin-top: 2px; }
 .content p { margin-top: 0.45rem; color: var(--ink-soft); font-size: 0.92rem; }
 
 /* ---------- collection ---------- */
@@ -317,7 +317,7 @@ header.shadow { box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(23, 19, 14, 0.0
 
 .stars { display: flex; gap: 2px; margin-top: 0.5rem; color: var(--gold); font-size: 0.95rem; }
 
-.price { display: block; font-size: 1.08rem; font-weight: 600; margin-top: 0.45rem; }
+.price { display: block; font-size: 1.08rem; font-weight: 700; margin-top: 0.45rem; }
 
 .cart-btn {
     position: absolute;
@@ -389,7 +389,8 @@ header.shadow { box-shadow: 0 1px 0 var(--line), 0 8px 24px rgba(23, 19, 14, 0.0
 .footer-box a { color: #b7ae9e; transition: color 0.25s var(--ease); }
 .footer-box a:hover { color: var(--gold); }
 
-.footer-logo img { filter: invert(1) brightness(1.6); width: 120px; }
+.footer-logo { color: var(--cream); }
+.footer-logo svg { width: 120px; height: auto; display: block; }
 .footer-tag { max-width: 300px; font-size: 0.92rem; color: #b7ae9e; }
 
 .social { display: flex; gap: 0.55rem; margin-top: 0.4rem; }

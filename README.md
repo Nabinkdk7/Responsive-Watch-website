@@ -6,7 +6,7 @@ A premium, fully responsive landing page for a luxury watch store, built with **
 
 - **High-quality imagery** — modern, high-resolution watch photography (see [IMAGE_LICENSES.md](IMAGE_LICENSES.md)), with `width`/`height` set to prevent layout shift and `loading="lazy"` below the fold.
 - **Mobile-first responsive design** — fluid `clamp()` typography, CSS Grid/Flexbox layouts, and breakpoints at 620 / 780 / 861 px.
-- **Premium visual system** — custom properties (CSS variables) for the full palette, Playfair Display + Inter pairing, gold accent styling, dark highlight band and promo panel.
+- **Premium visual system** — custom properties (CSS variables) for the full palette, clean Roboto type, gold accent styling, dark highlight band and promo panel.
 - **Smooth, accessible interactions** — scroll-reveal animations via `IntersectionObserver` that fully respect `prefers-reduced-motion`; mobile menu with proper `aria-expanded`/`aria-hidden` state, outside-click close, and 44 px touch targets.
 - **Cross-browser** — vendor-prefixed `backdrop-filter`, standard flex/grid with safe fallbacks, no experimental APIs.
 
